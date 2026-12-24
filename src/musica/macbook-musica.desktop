@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Música
+GenericName=Player de Música
+Comment=Ouça e organize suas músicas
+Exec=macbook-musica %U
+Icon=music-app
+Categories=AudioVideo;Audio;Player;
+Keywords=música;musica;biblioteca;player;mp3;playlist;
+X-Pomar-Keywords=música;musica;{palavras.musica}player;mp3;playlist;
+MimeType=audio/mpeg;audio/mp4;audio/x-m4a;audio/flac;audio/ogg;audio/x-vorbis+ogg;audio/x-opus+ogg;audio/x-wav;audio/aac;audio/x-mpegurl;
+StartupWMClass=macbook-musica
